@@ -1,15 +1,5 @@
 [
  {
-  "ts": "2026-11-22 09:49 UTC",
-  "tasks": {
-   "extract": "ok",
-   "clean": "ok",
-   "enrich": "ok",
-   "load": "ok",
-   "serve": "ok"
-  }
- },
- {
   "ts": "2026-11-23 10:49 UTC",
   "tasks": {
    "extract": "ok",
@@ -291,6 +281,16 @@
  },
  {
   "ts": "2026-12-22 08:58 UTC",
+  "tasks": {
+   "extract": "ok",
+   "clean": "ok",
+   "enrich": "ok",
+   "load": "ok",
+   "serve": "ok"
+  }
+ },
+ {
+  "ts": "2026-12-23 08:50 UTC",
   "tasks": {
    "extract": "ok",
    "clean": "ok",
